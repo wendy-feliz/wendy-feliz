@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Wendy Feliz 👋
 
-<!--
-**wendy-feliz/wendy-feliz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Head of CEO Office with 14+ years of executive support experience, currently supporting the CEO Office at Clara, a LatAm fintech.
 
-Here are some ideas to get you started:
+I help executive teams run without the chaos — combining trusted EA/Admin craft with AI automation for executive operations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+
+- 🗓️ Multi-time-zone calendars and executive priorities
+- ✈️ Executive travel planning and coordination
+- 🧾 Expenses, reconciliations, and CFDI workflows
+- 🎉 Events, offsites, and leadership logistics
+- 🤖 AI automation for executive operations, research, and follow-ups
+
+## Connect
+
+- LinkedIn: https://www.linkedin.com/in/wendy-feliz
+- Twitter: [@sorabella](https://twitter.com/sorabella)
+- Location: Puebla, Mexico
