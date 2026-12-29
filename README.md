@@ -17,4 +17,5 @@ I help executive teams run without the chaos — combining trusted EA/Admin craf
 - LinkedIn: https://www.linkedin.com/in/wendy-feliz
 - Twitter: [@sorabella](https://twitter.com/sorabella)
 - Location: Puebla, Mexico
+
 Work GitHub: [@wendy-feliz-clara](https://github.com/wendy-feliz-clara)
